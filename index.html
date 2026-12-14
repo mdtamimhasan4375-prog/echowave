@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EchoWave — Music for every hour of your day</title><meta name="description" content="Stream 90M+ songs, build playlists and discover original artists on EchoWave.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23ff5c7a'/><circle cx='50' cy='50' r='16' fill='%230b0714'/></svg>">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="disc"></span>Echo<span class="grad-text">Wave</span></a>
+<nav id="mainNav">
+<a href="index.html">Home</a><a href="browse.html">Browse</a><a href="playlists.html">Playlists</a><a href="premium.html">Premium</a><a href="about.html">About</a>
+</nav>
+<div class="nav-right">
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle theme">☀</button>
+<span id="authSlot"></span>
+<button class="icon-btn" id="burger" type="button" aria-label="Menu">☰</button>
+</div></div></header>
+
+<section class="hero"><div class="wrap hero-grid">
+<div><p class="eyebrow">90M+ songs · 4.2M playlists made daily</p>
+<h1>Your day has a <span class="grad-text">soundtrack.</span> We help you find it.</h1>
+<p class="lead">From monsoon-evening pop to 4AM electronic sets, EchoWave tunes itself to your taste — new drops every Friday, playlists for every mood, and sound quality that does the music justice.</p>
+<div class="hero-cta"><button class="btn" type="button" id="heroPlay">▶ Play today's top song</button><a class="btn ghost" href="premium.html">Try Premium</a></div>
+<div class="hero-stats">
+<div><b><span data-count="92" data-suffix="M+">0</span></b><span>Songs &amp; podcasts</span></div>
+<div><b><span data-count="38" data-suffix="M">0</span></b><span>Monthly listeners</span></div>
+<div><b><span data-count="180" data-suffix="+">0</span></b><span>Countries</span></div>
+</div></div>
+<div class="hero-art"><img class="main" src="images/hero-concert.jpg" alt="Concert crowd under stage lights">
+<div class="now-card"><img src="images/singer-blue.jpg" alt="Aria Vale"><div><b>Neon Monsoon</b><br><small style="color:var(--muted)">Aria Vale · 48.2M plays</small></div><div class="eq"><i></i><i></i><i></i><i></i></div></div></div>
+</div></section>
+<section class="block"><div class="wrap">
+<div class="sec-head"><div><h2>Top songs this week</h2><p>The tracks everyone has on repeat right now.</p></div><a class="btn ghost small" href="browse.html">Browse all music</a></div>
+<div class="track-list" id="topTracks"></div>
+</div></section>
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><h2>Browse by mood &amp; genre</h2><p>Pick a lane — we will queue the rest.</p></div></div>
+<div class="genre-grid" id="genreGrid"></div>
+</div></section>
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><h2>New &amp; notable albums</h2><p>Fresh releases from EchoWave artists.</p></div></div>
+<div class="grid" id="homeAlbums"></div>
+</div></section>
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><h2>Made for your moments</h2><p>Editorial playlists, refreshed every week.</p></div><a class="btn ghost small" href="playlists.html">All playlists</a></div>
+<div class="grid" id="homePlaylists"></div>
+</div></section>
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><h2>Artists on the rise</h2><p>Follow them before everyone else does.</p></div></div>
+<div class="artist-row" id="homeArtists"></div>
+</div></section>
+<section class="block" style="padding-top:0"><div class="wrap"><div class="split">
+<img class="round" src="images/headphones.jpg" alt="Listener enjoying music on headphones">
+<div><p class="eyebrow">EchoWave Premium</p>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);letter-spacing:-.03em;margin:12px 0">No ads. No skips limits. Just the music, in full.</h2>
+<ul class="checklist">
+<li>320 kbps high-quality audio on every device</li>
+<li>Download albums and playlists for offline listening</li>
+<li>Lyrics and karaoke mode for sing-along sessions</li>
+<li>Cancel anytime — keep your playlists forever</li>
+</ul>
+<div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="premium.html">See plans from $4.99</a><a class="btn ghost" href="signup.html">Start free</a></div>
+</div></div></div></section>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="disc"></span>Echo<span class="grad-text">Wave</span></a>
+<p style="color:var(--muted);margin-top:14px;max-width:340px">Over 90 million songs, podcasts and live sessions — tuned to your taste, wherever the day takes you.</p>
+<form class="news-form"><input type="email" placeholder="Email for Friday's new drops" aria-label="Email address"><button class="btn small" type="submit">Join</button></form></div>
+<div><h4>Listen</h4><a href="browse.html">Browse music</a><a href="playlists.html">Playlists</a><a href="premium.html">Premium plans</a><a href="dashboard.html">My library</a></div>
+<div><h4>Company</h4><a href="about.html">About EchoWave</a><a href="contact.html">Contact</a><a href="faq.html">Help &amp; FAQ</a><a href="signup.html">Create account</a></div>
+<div><h4>Artists</h4><a href="artist.html?id=aria-vale">Aria Vale</a><a href="artist.html?id=nova-kade">NOVA KADE</a><a href="artist.html?id=sana-reyes">Sana Reyes</a><a href="artist.html?id=elena-moss">Elena Moss</a></div>
+</div>
+<div class="foot-bottom"><span>© <span id="year"></span> EchoWave Music Ltd. All artists and recordings on this site are original to EchoWave.</span>
+<span>Dhaka · London · Toronto</span></div>
+</div></footer>
+<div id="player"><div class="bar">
+<div class="p-now"><img id="pImg" src="images/hero-concert.jpg" alt=""><div style="min-width:0"><b id="pTitle">Neon Monsoon</b><small id="pArtist">Aria Vale</small></div>
+<button class="p-btn" id="pLike" type="button" aria-label="Like current song">♡</button></div>
+<div class="p-controls"><div class="p-btns">
+<button class="p-btn" id="pShuffle" type="button" aria-label="Shuffle" title="Shuffle">⇄</button>
+<button class="p-btn" id="pPrev" type="button" aria-label="Previous">⏮</button>
+<button class="p-btn" id="pPlay" type="button" aria-label="Play or pause">▶</button>
+<button class="p-btn" id="pNext" type="button" aria-label="Next">⏭</button>
+<button class="p-btn" id="pRepeat" type="button" aria-label="Repeat" title="Repeat">↻</button></div>
+<div class="p-progress"><span id="pCur">0:00</span><input type="range" id="pSeek" min="0" max="214" value="0" aria-label="Seek"><span id="pTot">3:34</span></div></div>
+<div class="p-right"><span aria-hidden="true">🔊</span><input type="range" id="pVol" min="0" max="100" value="70" aria-label="Volume"></div>
+</div></div>
+<script src="script.js"></script>
+</body></html>

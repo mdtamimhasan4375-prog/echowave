@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Album — EchoWave</title><meta name="description" content="Listen to the full album on EchoWave.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23ff5c7a'/><circle cx='50' cy='50' r='16' fill='%230b0714'/></svg>">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="disc"></span>Echo<span class="grad-text">Wave</span></a>
+<nav id="mainNav">
+<a href="index.html">Home</a><a href="browse.html">Browse</a><a href="playlists.html">Playlists</a><a href="premium.html">Premium</a><a href="about.html">About</a>
+</nav>
+<div class="nav-right">
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle theme">☀</button>
+<span id="authSlot"></span>
+<button class="icon-btn" id="burger" type="button" aria-label="Menu">☰</button>
+</div></div></header>
+
+<section class="wrap"><div id="albumDetail"></div></section>
+<section class="block"><div class="wrap">
+<div class="sec-head"><div><h2>You may also like</h2><p>More albums in a similar mood.</p></div></div>
+<div class="grid" id="relatedAlbums"></div>
+</div></section>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="disc"></span>Echo<span class="grad-text">Wave</span></a>
+<p style="color:var(--muted);margin-top:14px;max-width:340px">Over 90 million songs, podcasts and live sessions — tuned to your taste, wherever the day takes you.</p>
+<form class="news-form"><input type="email" placeholder="Email for Friday's new drops" aria-label="Email address"><button class="btn small" type="submit">Join</button></form></div>
+<div><h4>Listen</h4><a href="browse.html">Browse music</a><a href="playlists.html">Playlists</a><a href="premium.html">Premium plans</a><a href="dashboard.html">My library</a></div>
+<div><h4>Company</h4><a href="about.html">About EchoWave</a><a href="contact.html">Contact</a><a href="faq.html">Help &amp; FAQ</a><a href="signup.html">Create account</a></div>
+<div><h4>Artists</h4><a href="artist.html?id=aria-vale">Aria Vale</a><a href="artist.html?id=nova-kade">NOVA KADE</a><a href="artist.html?id=sana-reyes">Sana Reyes</a><a href="artist.html?id=elena-moss">Elena Moss</a></div>
+</div>
+<div class="foot-bottom"><span>© <span id="year"></span> EchoWave Music Ltd. All artists and recordings on this site are original to EchoWave.</span>
+<span>Dhaka · London · Toronto</span></div>
+</div></footer>
+<div id="player"><div class="bar">
+<div class="p-now"><img id="pImg" src="images/hero-concert.jpg" alt=""><div style="min-width:0"><b id="pTitle">Neon Monsoon</b><small id="pArtist">Aria Vale</small></div>
+<button class="p-btn" id="pLike" type="button" aria-label="Like current song">♡</button></div>
+<div class="p-controls"><div class="p-btns">
+<button class="p-btn" id="pShuffle" type="button" aria-label="Shuffle" title="Shuffle">⇄</button>
+<button class="p-btn" id="pPrev" type="button" aria-label="Previous">⏮</button>
+<button class="p-btn" id="pPlay" type="button" aria-label="Play or pause">▶</button>
+<button class="p-btn" id="pNext" type="button" aria-label="Next">⏭</button>
+<button class="p-btn" id="pRepeat" type="button" aria-label="Repeat" title="Repeat">↻</button></div>
+<div class="p-progress"><span id="pCur">0:00</span><input type="range" id="pSeek" min="0" max="214" value="0" aria-label="Seek"><span id="pTot">3:34</span></div></div>
+<div class="p-right"><span aria-hidden="true">🔊</span><input type="range" id="pVol" min="0" max="100" value="70" aria-label="Volume"></div>
+</div></div>
+<script src="script.js"></script>
+</body></html>
